@@ -1,0 +1,13 @@
+/target/
+/gen/
+/portable/
+*.exe
+*.dll
+*.zip
+.env*
+*.log
+state.json
+usage.json
+auth.json
+OfficialCodex/
+*.tmp

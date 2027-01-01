@@ -1,0 +1,14 @@
+{
+  "productName": "LiteCodexGateway",
+  "version": "2.0.1",
+  "identifier": "app.litecodex.gateway",
+  "build": { "frontendDist": "ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:"
+    }
+  },
+  "bundle": { "icon": ["icons/icon.ico"] }
+}
